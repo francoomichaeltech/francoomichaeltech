@@ -1,6 +1,6 @@
 # Michael Francoo
 
-**Software Engineer — Full-Stack Web, Mobile (Flutter) & Applied AI**  
+**Software Engineer — Full-Stack & Applied AI**  
 Mbeya, Tanzania (EAT, UTC+3) · Open to Remote, Hybrid & Full-Time Engineering Opportunities
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-michaelfrancoo.me-1A1A1A?style=flat-square)](https://michaelfrancoo.me)
@@ -12,7 +12,7 @@ Mbeya, Tanzania (EAT, UTC+3) · Open to Remote, Hybrid & Full-Time Engineering O
 
 ### About
 
-I design and ship production **Full-Stack Web** applications, **offline-first Flutter** mobile software, and **Applied AI** systems engineered for real-world constraints — strict type safety, deterministic AI guardrails, automated testing, and reliable performance across low-connectivity environments.
+I design and build reliable **Full-Stack Web** applications, backend APIs, and **Applied AI** systems engineered for real-world constraints — strict TypeScript contracts, deterministic AI guardrails, automated testing, and offline-resilient performance.
 
 ---
 
@@ -20,25 +20,22 @@ I design and ship production **Full-Stack Web** applications, **offline-first Fl
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Languages** | `TypeScript` · `JavaScript (ES6+)` · `Dart` · `SQL` · `HTML5` · `CSS3` |
-| **Frontend & Mobile** | `Next.js (App Router)` · `React` · `Flutter` · `Tailwind CSS` · `PWAs` · `Offline-First UI` |
+| **Languages** | `TypeScript` · `JavaScript (ES6+)` · `SQL` · `HTML5` · `CSS3` · `Dart` |
+| **Frontend & Web** | `Next.js (App Router)` · `React` · `Tailwind CSS` · `Progressive Web Apps (PWAs)` |
 | **Backend & DevOps** | `Node.js` · `REST APIs` · `PostgreSQL` · `SQLite` · `Docker` · `GitHub Actions` · `Vercel` · `Linux CLI` |
-| **Applied AI & QA** | `Prompt Engineering` · `Deterministic Guardrails` · `SSE Streaming APIs` · `TensorFlow.js` · `Vitest` · `Jest` |
+| **Applied AI & QA** | `Structured Outputs` · `Prompt Engineering` · `Deterministic Guardrails` · `SSE Streaming` · `TensorFlow.js` · `Vitest` · `Jest` |
+| **Additional** | `Flutter` *(Offline-First Cross-Platform Mobile)* |
 
 ---
 
-### Engineering Focus & Selected Work
+### Featured Public Work
 
-- **Full-Stack Web & Enterprise Systems:** Architecting end-to-end TypeScript/Next.js platforms, double-entry ledger & reconciliation backends, clean RESTful APIs, and automated Git/Vercel CI/CD pipelines.
-- **Offline-First Mobile & Edge ML:** Building fast Flutter mobile apps and client-side TensorFlow.js PWAs that operate reliably with zero connectivity.
-- **Applied AI in Production:** Combining multimodal and conversational AI models with deterministic validation guardrails and real-time streaming responses.
-
-| Public Flagship | Focus | Stack | Links |
+| Project | Focus | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[SokoSeal Point](https://github.com/francoomichaeltech/sokoseal-point)** | Bilingual (Swahili/English) multimodal shop counter assistant with deterministic catalogue safety | Next.js, TypeScript, SAM 3.1, MediaPipe, Vitest | [Live Demo](https://sokoseal-point.vercel.app) |
 | **[M-Skana (MLN PWA)](https://github.com/francoomichaeltech/maize-lethal-necrosis-pwa)** | Offline-first two-stage MobileNetV2 crop disease detection PWA *(Diploma Final Year Project with @rehemathomas)* | JavaScript, TensorFlow.js, Service Workers | [Live PWA](https://maize-lethal-necrosis-pwa.vercel.app) |
 
-*Additional production work — including fintech reconciliation systems, offline institutional Flutter directories, and client Next.js platforms — is maintained in private repositories. Explore full details and interactive case studies at [michaelfrancoo.me](https://michaelfrancoo.me).*
+*Additional institutional and client work — including offline Flutter directories and Next.js platforms — is maintained in private repositories. Explore full details and live portfolio assistant at [michaelfrancoo.me](https://michaelfrancoo.me).*
 
 ---
 
